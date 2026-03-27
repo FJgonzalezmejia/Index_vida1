@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando González | Proyecto de Vida 2026</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --primary-tech: #0052FF; /* Azul Cobalto */
+            --primary-bio: #00C897;  /* Verde Esmeralda */
+            --dark-navy: #0F172A;
+            --soft-gray: #F8FAFC;
+            --text-main: #1E293B;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background-color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Tipografía Técnica */
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; }
+
+        /* Navbar Glassmorphism */
+        .navbar {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding: 1rem 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 90% 10%, rgba(0, 200, 151, 0.05), transparent),
+                        radial-gradient(circle at 10% 90%, rgba(0, 82, 255, 0.05), transparent);
+        }
+
+        .hero-title {
+            font-weight: 800;
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            letter-spacing: -2px;
+            background: linear-gradient(90deg, var(--primary-tech), var(--primary-bio));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Secciones */
+        section { padding: 120px 0; }
+        .section-tag {
+            color: var(--primary-tech);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        /* Ruleta de Vida Container */
+        .chart-container {
+            position: relative;
+            margin: auto;
+            height: 400px;
+            width: 400px;
+        }
+
+        /* Cards Profesionales */
+        .card-meta {
+            border: 1px solid #E2E8F0;
+            border-radius: 24px;
+            padding: 2rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            background: #fff;
+            height: 100%;
+        }
+        .card-meta:hover {
+            border-color: var(--primary-tech);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 82, 255, 0.06);
+        }
+
+        /* Footer Estilo Ingeniero */
+        footer {
+            background: var(--dark-navy);
+            color: #fff;
+            padding: 100px 0 50px;
+            border-radius: 50px 50px 0 0;
+        }
+
+        .dedicatoria-box {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 3rem;
+            border-radius: 30px;
+        }
+
+        .highlight-quote {
+            font-size: 1.5rem;
+            font-weight: 300;
+            border-left: 3px solid var(--primary-bio);
+            padding-left: 2rem;
+            margin: 3rem 0;
+        }
+
+        /* Animación de pulso para Bio */
+        .pulse-bio {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">FERNANDO<span style="color: var(--primary-bio);">.</span>G</a>
+            <div class="ms-auto mono d-none d-md-block text-muted">SISTEMAS_BIOMEDICA_2026</div>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-up">
+                    <span class="mono mb-3 d-block text-primary">// PROYECTO DE VIDA</span>
+                    <h1 class="hero-title">Fernando José González Mejía</h1>
+                    <p class="lead text-secondary my-4 pe-lg-5">
+                        Estudiante de Bachillerato en Computación con enfoque en innovación tecnológica. Mi misión es fusionar el software y la salud para impactar positivamente en la sociedad guatemalteca.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#biografia" class="btn btn-dark px-4 py-3 rounded-pill">Explorar Perfil</a>
+                        <a href="#metas" class="btn btn-outline-dark px-4 py-3 rounded-pill">Plan de Vida</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block" data-aos="zoom-in">
+                    <div class="pulse-bio text-center">
+                        <i class="bi bi-cpu" style="font-size: 8rem; color: var(--primary-tech); opacity: 0.1;"></i>
+                        <i class="bi bi-activity" style="font-size: 10rem; color: var(--primary-bio); margin-left: -50px;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="biografia" class="bg-light">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="section-tag">Perfil Académico</span>
+                    <h2 class="fw-bold mb-4">Autobiografía</h2>
+                    <p>Nacido en Quetzaltenango el 27 de diciembre de 2007, mi camino ha estado marcado por la curiosidad técnica. Actualmente curso 5to Bachillerato en el Colegio Técnico Empresarial Integral Superior de los Altos (CTEISA).</p>
+                    <p class="text-secondary small">Mi formación técnica se complementa con la disciplina deportiva y una sólida base de valores familiares inculcados por mis padres, Juan Fernando y Leydi Cristina.</p>
+                    
+                    <div class="mt-5 p-4 bg-white rounded-4 shadow-sm border">
+                        <h5 class="fw-bold mb-3">Valores Core</h5>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill">Responsabilidad</span>
+                            <span class="badge bg-success-subtle text-success px-3 py-2 rounded-pill">Disciplina</span>
+                            <span class="badge bg-info-subtle text-info px-3 py-2 rounded-pill">Perseverancia</span>
+                            <span class="badge bg-dark-subtle text-dark px-3 py-2 rounded-pill">Respeto</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+                        <span class="section-tag">Fortalezas del Ingeniero</span>
+                        <div class="mb-4">
+                            <label class="mono">Capacidad Analítica</label>
+                            <div class="progress" style="height: 6px;"><div class="progress-bar bg-primary" style="width: 95%"></div></div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="mono">Autodidacta</label>
+                            <div class="progress" style="height: 6px;"><div class="progress-bar bg-success" style="width: 90%"></div></div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="mono">Gestión de Proyectos</label>
+                            <div class="progress" style="height: 6px;"><div class="progress-bar bg-info" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ruleta">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-tag">Estado Actual</span>
+                <h2 class="fw-bold">Rueda de la Vida</h2>
+                <p class="text-secondary">Análisis visual de equilibrio personal y áreas de oportunidad.</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="zoom-in">
+                    <div class="chart-container">
+                        <canvas id="ruletaVidaChart"></canvas>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h4 class="fw-bold mb-4">Análisis de Resultados</h4>
+                    <div class="mb-4">
+                        <h6 class="text-success"><i class="bi bi-arrow-up-circle me-2"></i>Áreas de Excelencia</h6>
+                        <p class="small">Salud mental/física, Economía y Familia. Estos pilares me brindan la seguridad y motivación necesaria.</p>
+                    </div>
+                    <div class="mb-4">
+                        <h6 class="text-danger"><i class="bi bi-arrow-down-circle me-2"></i>Áreas de Enfoque (Mejora)</h6>
+                        <p class="small">Amigos y Recreación. Mi prioridad es equilibrar mis responsabilidades con espacios de ocio saludable.</p>
+                    </div>
+                    <div class="alert alert-primary border-0 rounded-4">
+                        <i class="bi bi-lightbulb me-2"></i><strong>Plan de Acción:</strong> Implementar horarios integrales que asignen bloques de descanso y convivencia.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metas" class="bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Hoja de Ruta Profesional</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-meta">
+                        <span class="mono text-primary mb-3 d-block">01. Corto Plazo</span>
+                        <h5 class="fw-bold">Graduación & Base</h5>
+                        <ul class="list-unstyled mt-3 small text-secondary">
+                            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Culminar 5to Bachillerato.</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Ingreso a Ingeniería.</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i>Dominio de herramientas de productividad.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-meta">
+                        <span class="mono text-success mb-3 d-block">02. Mediano Plazo</span>
+                        <h5 class="fw-bold">Experiencia & IA</h5>
+                        <ul class="list-unstyled mt-3 small text-secondary">
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Pasantías en sector tecnológico.</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Certificaciones en IA y Cloud.</li>
+                            <li class="mb-2"><i class="bi bi-check2 text-success me-2"></i>Independencia financiera.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-meta">
+                        <span class="mono text-dark mb-3 d-block">03. Largo Plazo</span>
+                        <h5 class="fw-bold">Liderazgo & Impacto</h5>
+                        <ul class="list-unstyled mt-3 small text-secondary">
+                            <li class="mb-2"><i class="bi bi-star-fill text-warning me-2"></i>Graduación Universitaria.</li>
+                            <li class="mb-2"><i class="bi bi-star-fill text-warning me-2"></i>Estabilidad en Sector Salud-Tech.</li>
+                            <li class="mb-2"><i class="bi bi-star-fill text-warning me-2"></i>Apoyo integral a mi familia.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up">
+                    <div class="dedicatoria-box">
+                        <h2 class="fw-bold mb-4">Dedicatoria</h2>
+                        <p class="text-light-50">
+                            Dedico este proyecto de vida en primer lugar a <strong>Dios</strong>, por guiar mi camino y darme la fortaleza para seguir adelante en mi formación personal y académica.
+                        </p>
+                        <p class="text-light-50">
+                            A mis padres y a mi familia, por su amor, apoyo y enseñanzas, que han sido fundamentales en mi crecimiento. A mis maestros, por compartir sus conocimientos y contribuir a mi desarrollo integral.
+                        </p>
+                        
+                        <div class="highlight-quote">
+                            “Hoy tengo sueños, metas y un camino claro. Con la ayuda de Dios, el apoyo de mi familia y mi esfuerzo personal, estoy convencido de que podré construir el futuro que deseo.”
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center mt-5 pt-4 border-top border-secondary">
+                            <div class="mono text-secondary">Quetzaltenango, Guatemala</div>
+                            <div class="mono text-secondary">© 2026 FERNANDO GONZÁLEZ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Configuración de la Ruleta de Vida Animada
+        const ctx = document.getElementById('ruletaVidaChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'polarArea',
+            data: {
+                labels: ['Salud', 'Economía', 'Familia', 'Amigos', 'Recreación'],
+                datasets: [{
+                    label: 'Nivel Actual',
+                    data: [10, 9, 10, 4, 3], // Datos basados en tu documento
+                    backgroundColor: [
+                        'rgba(0, 200, 151, 0.5)', // Bio verde
+                        'rgba(0, 82, 255, 0.5)',  // Tech azul
+                        'rgba(15, 23, 42, 0.5)',  // Navy
+                        'rgba(255, 99, 132, 0.5)', // Amigos rojo
+                        'rgba(255, 206, 86, 0.5)'  // Recreación amarillo
+                    ],
+                    borderWidth: 2,
+                    borderColor: '#fff'
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    r: {
+                        suggestedMin: 0,
+                        suggestedMax: 10,
+                        ticks: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom' }
+                },
+                animation: {
+                    animateRotate: true,
+                    animateScale: true,
+                    duration: 2000
+                }
+            }
+        });
+    </script>
+</body>
+</html>
